@@ -6,7 +6,7 @@ Il goal per questo secondo ed ultimo sprint è quello di sviluppare e documentar
 
 ### Sprint backlog:
 È possibile vedere lo sprint backlog 
-[qui](https://docs.google.com/spreadsheets/d/1nNU0SebR69Mymqe02Dtxla9eiI3MEgEdXBw3zJLe5Ck/edit?usp=sharing).<br>
+[qui](https://github.com/elisacomposta/book-and-drive/blob/main/documentation/Sprint2Backlog.pdf).<br>
 
 ### Sprint planning
 All'inizio dello sprint, così come per il primo sprint, il team si è riunito per pianificare il lavoro delle due settimane successive.<br>
@@ -29,7 +29,7 @@ Così come era stato menzionato nella sezione di Sprint planning, la priorità d
 
 ### Test cases 
 È possibile vedere la descrizione dei test cases 
-[qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit?usp=sharing).<br>
+[qui](https://github.com/elisacomposta/book-and-drive/blob/main/documentation/TestCases.pdf).<br>
 Durante una riunione con tutti i membri del team, si è pensato di fare i test solo sulle funzionalità di maggior rilevanza, tralasciando quelle più banali (come la sezione help).
 
 ### Sprint retrospective
