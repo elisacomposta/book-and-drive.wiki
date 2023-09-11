@@ -7,7 +7,7 @@ Queste sono state scelte coerentemente rispettando la capacità di lavoro del te
 
 ### Sprint backlog:
 È possibile vedere lo sprint backlog 
-[qui](https://docs.google.com/spreadsheets/d/1yiU0u5NsppSpSNrtOf5n80RA-hjjZYkbn4SbT9YEfjE/edit?usp=sharing).<br>
+[qui](https://github.com/elisacomposta/book-and-drive/blob/main/documentation/Sprint1Backlog.pdf).<br>
 
 ### Sprint planning
 All'inizio dello sprint il team si è riunito per pianificare il lavoro delle settimane successive.<br>
@@ -28,7 +28,7 @@ Dopo aver fatto il punto della situazione generale, si programmava il lavoro da 
 
 ### Test cases 
 È possibile vedere la descrizione dei test cases 
-[qui](https://docs.google.com/spreadsheets/d/1ZOMBYDAjoAh5Y1bTQ7PlEZu_4pM1m2S4884Kv2B07v0/edit?usp=sharing).
+[qui](https://github.com/elisacomposta/book-and-drive/blob/main/documentation/TestCases.pdf).
 
 ### Sprint retrospective
 Al termine dello sprint è stato tenuto un meeting per fare il punto della situazione, di seguito esposta.<br>
