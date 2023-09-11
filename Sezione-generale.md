@@ -13,7 +13,7 @@ La strategia scelta per questo progetto è la "git feature branch workflow" in q
 ### Product Backlog:
 
 È possibile visionare il backlog 
-[qui](https://docs.google.com/spreadsheets/d/1SgFjDgSlsyIYh5enhXKvNeZgdLvCBn1SoT6J_6K_yMU/edit?usp=sharing) .<br>
+[qui](https://github.com/elisacomposta/book-and-drive/blob/main/documentation/ProductBacklog.pdf) .<br>
 
 ### Definizione di _done_:
 
